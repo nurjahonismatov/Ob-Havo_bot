@@ -1,0 +1,13 @@
+aiogram>=3.15.0,<4.0.0
+SQLAlchemy>=2.0.35,<3.0.0
+asyncpg>=0.30.0
+alembic>=1.14.0
+pydantic-settings>=2.6.0
+httpx>=0.28.0
+APScheduler>=3.10.4
+matplotlib>=3.9.0
+redis>=5.2.0
+pytz>=2024.2
+tzdata>=2024.2
+pytest>=8.3.0
+pytest-asyncio>=0.24.0

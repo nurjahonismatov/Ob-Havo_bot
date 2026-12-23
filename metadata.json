@@ -1,0 +1,6 @@
+{
+  "name": "MeteoUZ",
+  "description": "O‘zbekistonning barcha viloyatlari va tumanlari uchun real ob-havo platformasi, Telegram bot arxitekturasi va admin paneli.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
